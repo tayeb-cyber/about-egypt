@@ -1,0 +1,101 @@
+
+body {
+    background-color: peachpuff;
+    font-family: Arial, sans-serif;
+    margin: 10px;
+    padding: 10px;
+}
+
+h1 {
+    color: grey;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 10px;
+    padding: 5px;
+}
+
+h2 {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 10px;
+    padding: 5px;
+}
+
+h3 {
+    font-style: italic;
+    margin: 10px;
+    padding: 5px;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: sandybrown;
+    border: 2px solid seashell;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.navbar-brand {
+    color: olive !important;
+    font-weight: bold;
+}
+
+.navbar .nav-link {
+    color: olive !important;
+    margin: 5px;
+}
+
+.navbar .nav-link:hover {
+    color: white !important;
+}
+
+/* Gallery */
+.gallery {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* Home Image */
+.main-image {
+    max-height: 400px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+}
+
+/* Tables */
+table, th, td {
+    border: 2px solid honeydew;
+    border-collapse: collapse;
+}
+
+table {
+    margin: 10px;
+}
+
+tr {
+    background-color: palegoldenrod;
+}
+
+th, td {
+    padding: 10px;
+    color: purple;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* Video */
+iframe {
+    border: 2px solid honeydew;
+    border-radius: 10px;
+    max-width: 100%;
+}
